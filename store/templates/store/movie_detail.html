@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ movie.title }}</title>
+</head>
+<body>
+    <h1>{{ movie.title }}</h1>
+    <p><strong>Code:</strong> {{ movie.code }}</p>
+    <p><strong>Duration:</strong> {{ movie.duration }}</p>
+    <p><strong>Genre:</strong> {{ movie.genre }}</p>
+    <p><strong>Views:</strong> {{ movie.views }}</p>
+    <p><a href="{{ movie.file.url }}">🎥 Watch / Download</a></p>
+</body>
+</html>
